@@ -1,0 +1,17 @@
+[
+  {"id": 1,  "pregunta": "¿Cuántos días tengo para pedir un examen supletorio?", "fuente": "04_supletorios_habilitaciones_validaciones.md"},
+  {"id": 2,  "pregunta": "¿Con qué nota se aprueba una habilitación?", "fuente": "04_supletorios_habilitaciones_validaciones.md"},
+  {"id": 3,  "pregunta": "¿Cuál es la nota mínima para aprobar una materia?", "fuente": "03_evaluacion_y_notas.md"},
+  {"id": 4,  "pregunta": "¿Puedo pedir un segundo calificador si no estoy de acuerdo con mi nota?", "fuente": "03_evaluacion_y_notas.md"},
+  {"id": 5,  "pregunta": "¿Con qué porcentaje de faltas pierdo una asignatura?", "fuente": "05_asistencia_y_bajo_rendimiento.md"},
+  {"id": 6,  "pregunta": "¿Qué pasa si pierdo el 30% de las materias del semestre?", "fuente": "05_asistencia_y_bajo_rendimiento.md"},
+  {"id": 7,  "pregunta": "¿Cuántos créditos puedo inscribir como máximo por semestre?", "fuente": "01_matricula.md"},
+  {"id": 8,  "pregunta": "¿Hasta cuándo puedo cancelar toda la matrícula y me devuelven la plata?", "fuente": "02_adiciones_y_cancelaciones.md"},
+  {"id": 9,  "pregunta": "¿Qué necesito para graduarme de un programa universitario?", "fuente": "07_grados_y_certificados.md"},
+  {"id": 10, "pregunta": "¿Qué promedio necesito para el grado de honor?", "fuente": "07_grados_y_certificados.md"},
+  {"id": 11, "pregunta": "¿Cuánto cuesta un certificado de calificaciones en los programas virtuales?", "fuente": "08_derechos_pecuniarios_virtual_2024.md"},
+  {"id": 12, "pregunta": "¿Qué porcentaje del programa me pueden homologar si vengo de otra universidad?", "fuente": "06_reintegro_transferencia_homologacion.md"},
+  {"id": 13, "pregunta": "¿En qué página me inscribo para estudiar en UNIVIDA?", "fuente": "09_inscripcion_univida.md"},
+  {"id": 14, "pregunta": "¿Quién ganó el mundial de fútbol de 2022?", "fuente": null},
+  {"id": 15, "pregunta": "¿Cuál es el horario del gimnasio de la universidad?", "fuente": null}
+]

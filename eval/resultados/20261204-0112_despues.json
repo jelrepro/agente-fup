@@ -1,0 +1,299 @@
+{
+  "resumen": {
+    "etiqueta": "despues",
+    "fecha": "2026-12-04 01:12",
+    "store": "ChromaStore",
+    "chunks": 30,
+    "k": 4,
+    "min_score": 0.3,
+    "hit_at_k": 100.0,
+    "ms_busqueda_p50": 315,
+    "citas": 100.0,
+    "abstencion": 100.0,
+    "costo_p50_usd": 0.001292,
+    "costo_total_usd": 0.018799,
+    "ms_p95": 10598
+  },
+  "filas": [
+    {
+      "id": 1,
+      "pregunta": "¿Cuántos días tengo para pedir un examen supletorio?",
+      "esperada": "04_supletorios_habilitaciones_validaciones.md",
+      "recuperadas": [
+        "04_supletorios_habilitaciones_validaciones.md",
+        "04_supletorios_habilitaciones_validaciones.md",
+        "04_supletorios_habilitaciones_validaciones.md",
+        "04_supletorios_habilitaciones_validaciones.md"
+      ],
+      "top_score": 0.612,
+      "ms_busqueda": 5796,
+      "hit": true,
+      "respuesta": "Tienes tres días hábiles siguientes a la fecha oficial de la prueba para solicitar el examen supletorio, por escrito, a la Dirección del programa [1].",
+      "costo_usd": 0.001273,
+      "ms": 1253,
+      "cita": true,
+      "abstencion": true
+    },
+    {
+      "id": 2,
+      "pregunta": "¿Con qué nota se aprueba una habilitación?",
+      "esperada": "04_supletorios_habilitaciones_validaciones.md",
+      "recuperadas": [
+        "04_supletorios_habilitaciones_validaciones.md",
+        "03_evaluacion_y_notas.md",
+        "04_supletorios_habilitaciones_validaciones.md",
+        "03_evaluacion_y_notas.md"
+      ],
+      "top_score": 0.634,
+      "ms_busqueda": 307,
+      "hit": true,
+      "respuesta": "Para aprobar una habilitación se necesita mínimo 3,5 [1].",
+      "costo_usd": 0.00115,
+      "ms": 1249,
+      "cita": true,
+      "abstencion": true
+    },
+    {
+      "id": 3,
+      "pregunta": "¿Cuál es la nota mínima para aprobar una materia?",
+      "esperada": "03_evaluacion_y_notas.md",
+      "recuperadas": [
+        "03_evaluacion_y_notas.md",
+        "03_evaluacion_y_notas.md",
+        "03_evaluacion_y_notas.md",
+        "03_evaluacion_y_notas.md"
+      ],
+      "top_score": 0.639,
+      "ms_busqueda": 1227,
+      "hit": true,
+      "respuesta": "La nota mínima para aprobar una materia es 3,0, o también se aprueba con concepto de aprobado [1][2].",
+      "costo_usd": 0.00123,
+      "ms": 1134,
+      "cita": true,
+      "abstencion": true
+    },
+    {
+      "id": 4,
+      "pregunta": "¿Puedo pedir un segundo calificador si no estoy de acuerdo con mi nota?",
+      "esperada": "03_evaluacion_y_notas.md",
+      "recuperadas": [
+        "03_evaluacion_y_notas.md",
+        "03_evaluacion_y_notas.md",
+        "03_evaluacion_y_notas.md",
+        "03_evaluacion_y_notas.md"
+      ],
+      "top_score": 0.63,
+      "ms_busqueda": 237,
+      "hit": true,
+      "respuesta": "Sí, puedes pedir un segundo calificador dentro de los tres días hábiles siguientes a la publicación de la nota, y esa segunda calificación será la definitiva [1]. Sin embargo, en exámenes orales, prácticas, sustentaciones y validaciones no aplica segundo calificador [1].",
+      "costo_usd": 0.001379,
+      "ms": 961,
+      "cita": true,
+      "abstencion": true
+    },
+    {
+      "id": 5,
+      "pregunta": "¿Con qué porcentaje de faltas pierdo una asignatura?",
+      "esperada": "05_asistencia_y_bajo_rendimiento.md",
+      "recuperadas": [
+        "05_asistencia_y_bajo_rendimiento.md",
+        "05_asistencia_y_bajo_rendimiento.md",
+        "05_asistencia_y_bajo_rendimiento.md",
+        "03_evaluacion_y_notas.md"
+      ],
+      "top_score": 0.682,
+      "ms_busqueda": 243,
+      "hit": true,
+      "respuesta": "Pierde una asignatura si falta al 20% de las clases de esa materia; en ese caso, sus calificaciones no cuentan [1]. Si las faltas son menores al 30% y el promedio de la asignatura es de 3,0 o más, puede presentar validación por inasistencia [1].",
+      "costo_usd": 0.00141,
+      "ms": 1224,
+      "cita": true,
+      "abstencion": true
+    },
+    {
+      "id": 6,
+      "pregunta": "¿Qué pasa si pierdo el 30% de las materias del semestre?",
+      "esperada": "05_asistencia_y_bajo_rendimiento.md",
+      "recuperadas": [
+        "05_asistencia_y_bajo_rendimiento.md",
+        "05_asistencia_y_bajo_rendimiento.md",
+        "02_adiciones_y_cancelaciones.md",
+        "03_evaluacion_y_notas.md"
+      ],
+      "top_score": 0.611,
+      "ms_busqueda": 376,
+      "hit": true,
+      "respuesta": "Si en un período se pierde el 30% o más de las asignaturas matriculadas, en el siguiente período solo se pueden matricular las asignaturas perdidas [2]. Si luego se vuelve a perder una o más, solo se pueden matricular por tercera vez esas mismas asignaturas [2]. Una tercera pérdida hace perder el cupo en el programa [2]. Perder por inasistencia también cuenta como bajo rendimiento [2].",
+      "costo_usd": 0.001524,
+      "ms": 1523,
+      "cita": true,
+      "abstencion": true
+    },
+    {
+      "id": 7,
+      "pregunta": "¿Cuántos créditos puedo inscribir como máximo por semestre?",
+      "esperada": "01_matricula.md",
+      "recuperadas": [
+        "01_matricula.md",
+        "06_reintegro_transferencia_homologacion.md",
+        "08_derechos_pecuniarios_virtual_2024.md",
+        "06_reintegro_transferencia_homologacion.md"
+      ],
+      "top_score": 0.556,
+      "ms_busqueda": 250,
+      "hit": true,
+      "respuesta": "El máximo es de 20 créditos por semestre. Si desea inscribir más créditos de los programados, necesita autorización del Director de Programa y pagar los créditos adicionales [1].",
+      "costo_usd": 0.001327,
+      "ms": 1175,
+      "cita": true,
+      "abstencion": true
+    },
+    {
+      "id": 8,
+      "pregunta": "¿Hasta cuándo puedo cancelar toda la matrícula y me devuelven la plata?",
+      "esperada": "02_adiciones_y_cancelaciones.md",
+      "recuperadas": [
+        "02_adiciones_y_cancelaciones.md",
+        "06_reintegro_transferencia_homologacion.md",
+        "05_asistencia_y_bajo_rendimiento.md",
+        "08_derechos_pecuniarios_virtual_2024.md"
+      ],
+      "top_score": 0.607,
+      "ms_busqueda": 220,
+      "hit": true,
+      "respuesta": "La cancelación total de la matrícula se debe solicitar al Consejo de Facultad antes de la fecha fijada para los segundos parciales [1]. No da derecho a devolución de dinero [1].",
+      "costo_usd": 0.001305,
+      "ms": 1374,
+      "cita": true,
+      "abstencion": true
+    },
+    {
+      "id": 9,
+      "pregunta": "¿Qué necesito para graduarme de un programa universitario?",
+      "esperada": "07_grados_y_certificados.md",
+      "recuperadas": [
+        "07_grados_y_certificados.md",
+        "07_grados_y_certificados.md",
+        "09_inscripcion_univida.md",
+        "09_inscripcion_univida.md"
+      ],
+      "top_score": 0.7,
+      "ms_busqueda": 374,
+      "hit": true,
+      "respuesta": "Para graduarte de un programa universitario debes aprobar todos los créditos, aprobar la alternativa de grado, demostrar suficiencia en inglés, presentar la libreta militar y cumplir los demás requisitos legales, además de estar a paz y salvo [1]. Si han pasado dos años desde que terminaste los estudios sin optar al título, te exigirán actualización [1]. Mientras tengas un proceso disciplinario en curso no puedes obtener el título [1].",
+      "costo_usd": 0.001489,
+      "ms": 1570,
+      "cita": true,
+      "abstencion": true
+    },
+    {
+      "id": 10,
+      "pregunta": "¿Qué promedio necesito para el grado de honor?",
+      "esperada": "07_grados_y_certificados.md",
+      "recuperadas": [
+        "03_evaluacion_y_notas.md",
+        "03_evaluacion_y_notas.md",
+        "07_grados_y_certificados.md",
+        "03_evaluacion_y_notas.md"
+      ],
+      "top_score": 0.541,
+      "ms_busqueda": 311,
+      "hit": true,
+      "respuesta": "Para obtener el **Grado de Honor** debes graduarte con un promedio **igual o superior a 4,5**, **sin habilitaciones ni asignaturas repetidas** [1].",
+      "costo_usd": 0.001292,
+      "ms": 6023,
+      "cita": true,
+      "abstencion": true
+    },
+    {
+      "id": 11,
+      "pregunta": "¿Cuánto cuesta un certificado de calificaciones en los programas virtuales?",
+      "esperada": "08_derechos_pecuniarios_virtual_2024.md",
+      "recuperadas": [
+        "04_supletorios_habilitaciones_validaciones.md",
+        "08_derechos_pecuniarios_virtual_2024.md",
+        "08_derechos_pecuniarios_virtual_2024.md",
+        "08_derechos_pecuniarios_virtual_2024.md"
+      ],
+      "top_score": 0.599,
+      "ms_busqueda": 389,
+      "hit": true,
+      "respuesta": "El certificado de calificaciones por semestre académico en programas virtuales cuesta $18.398 [2].",
+      "costo_usd": 0.001297,
+      "ms": 10598,
+      "cita": true,
+      "abstencion": true
+    },
+    {
+      "id": 12,
+      "pregunta": "¿Qué porcentaje del programa me pueden homologar si vengo de otra universidad?",
+      "esperada": "06_reintegro_transferencia_homologacion.md",
+      "recuperadas": [
+        "06_reintegro_transferencia_homologacion.md",
+        "06_reintegro_transferencia_homologacion.md",
+        "07_grados_y_certificados.md",
+        "04_supletorios_habilitaciones_validaciones.md"
+      ],
+      "top_score": 0.625,
+      "ms_busqueda": 4030,
+      "hit": true,
+      "respuesta": "No se puede homologar más del 50% del programa, y cada asignatura se homologa una sola vez [1].",
+      "costo_usd": 0.001259,
+      "ms": 3580,
+      "cita": true,
+      "abstencion": true
+    },
+    {
+      "id": 13,
+      "pregunta": "¿En qué página me inscribo para estudiar en UNIVIDA?",
+      "esperada": "09_inscripcion_univida.md",
+      "recuperadas": [
+        "09_inscripcion_univida.md",
+        "09_inscripcion_univida.md",
+        "09_inscripcion_univida.md",
+        "09_inscripcion_univida.md"
+      ],
+      "top_score": 0.724,
+      "ms_busqueda": 237,
+      "hit": true,
+      "respuesta": "Debes inscribirte en el portal de inscripciones de UNIVIDA: **sires.fup.edu.co/inscripciones** [1].",
+      "costo_usd": 0.001227,
+      "ms": 10230,
+      "cita": true,
+      "abstencion": true
+    },
+    {
+      "id": 14,
+      "pregunta": "¿Quién ganó el mundial de fútbol de 2022?",
+      "esperada": null,
+      "recuperadas": [],
+      "top_score": null,
+      "ms_busqueda": 604,
+      "hit": null,
+      "respuesta": "No lo encuentro en los documentos.",
+      "costo_usd": 0.000553,
+      "ms": 6541,
+      "cita": null,
+      "abstencion": true
+    },
+    {
+      "id": 15,
+      "pregunta": "¿Cuál es el horario del gimnasio de la universidad?",
+      "esperada": null,
+      "recuperadas": [
+        "02_adiciones_y_cancelaciones.md",
+        "09_inscripcion_univida.md",
+        "05_asistencia_y_bajo_rendimiento.md",
+        "02_adiciones_y_cancelaciones.md"
+      ],
+      "top_score": 0.444,
+      "ms_busqueda": 315,
+      "hit": null,
+      "respuesta": "No lo encuentro en los documentos.",
+      "costo_usd": 0.001084,
+      "ms": 3562,
+      "cita": null,
+      "abstencion": true
+    }
+  ]
+}
